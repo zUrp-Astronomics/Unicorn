@@ -94,3 +94,16 @@ jobs:
           echo "image: node/python3/bash/git disponibles ; checkout OK."
           echo "⚠ Ce vert ne prouve RIEN du code."
           echo "   Remplace ce step par ta commande de test (## Test du CLAUDE.md), dans CE job — l'image porte deja ta toolchain. Renommer le job EST le signal que ce projet a pose sa suite."
+
+      # The check of zUrp-Astronomics — the step of readme-kit/member-check.yml of zUrp-Astronomics/.github, pasted ONCE in
+      # .gitea/workflows/ci.yml, under the `steps:` of a job that has checked the repository out (it needs node).
+      #
+      # At each run, it fetches the check of a member (member-check.mjs) and the configuration of zUrp-Astronomics
+      # (zurp-o-matic.yml) from https://raw.githubusercontent.com/zUrp-Astronomics/.github/HEAD/readme-kit/check/, where each deployment of https://zurp-astronomics.github.io/ publishes them,
+      # then checks this repository as the build of the site reads it: the step fails when the check finds
+      # an error, and passes otherwise. When they cannot be fetched, it warns that NO CHECK RAN, and passes.
+      # A change of the rules reaches it within 5 minutes, with nothing to change here. Do not edit the
+      # line: the build of the site looks for it, as is, in .gitea/workflows/ci.yml.
+      - name: Check of zUrp-Astronomics
+        run: |
+          node --input-type=module -e 'import{mkdtempSync as m,writeFileSync as w}from"node:fs";import{tmpdir as t}from"node:os";import{join as j}from"node:path";import{spawnSync as s}from"node:child_process";const u="https://raw.githubusercontent.com/zUrp-Astronomics/.github/HEAD/readme-kit/check/",f=["member-check.mjs","zurp-o-matic.yml"],d=m(j(t(),"member-check-"));try{for(const n of f){const r=await fetch(u+n,{signal:AbortSignal.timeout(60000)});if(!r.ok)throw Error("HTTP "+r.status+" for "+u+n);w(j(d,n),Buffer.from(await r.arrayBuffer()))}}catch(e){console.log("::warning title=zurp-o-matic::NO CHECK RAN - the check of the organisation could not be fetched from "+u+" ("+(e.cause?.code??e.cause?.message??e.message)+") - this step passes without it");process.exit(0)}const g=process.env.GITHUB_REPOSITORY;process.exit(s(process.execPath,[j(d,f[0]),"--config",j(d,f[1]),...(g?["--repo",g.split("/").pop()]:[])],{stdio:"inherit"}).status??1)'
