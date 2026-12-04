@@ -15,28 +15,50 @@
 # release GitHub), le rang dans sa section. Le statut s'écrit ici, c'est l'humain qui le décide.
 
 name: Unicorn
-tagline: >-
-  A complete mount controller in a Tic-Tac box: dual-axis steppers, GNSS, encoders and a Wi-Fi hand
-  controller, on TeenAstro.
+tagline:
+  fr: >-
+    Un contrôleur de monture complet dans une boîte de Tic-Tac : moteurs pas à pas sur deux axes,
+    GNSS, codeurs et raquette de commande Wi-Fi, sur TeenAstro.
+  en: >-
+    A complete mount controller in a Tic-Tac box: dual-axis steppers, GNSS, encoders and a Wi-Fi hand
+    controller, on TeenAstro.
 slogan: Small but effective
-category: Controller
+category:
+  fr: Contrôleur
+  en: Controller
 section: gadgets          # mounts | cameras | gadgets | future
 status: wip               # wip | future | released — décidé par l'humain, jamais déduit d'une release
 basedOn: TeenAstro
 
 description:
-  - >-
-    Unicorn is a pocket-sized controller for astronomical mounts, fitting in a Tic-Tac box. Based on
-    the TeenAstro project, adapted for minimal footprint and maximal portability.
-  - >-
-    Full-featured despite the size: dual-axis stepper control (TMC2660), integrated GNSS, encoder
-    support, WiFi through the hand controller, INDI/ASCOM compatible. A Tic-Tac box that outperforms
-    most commercial hand controllers.
+  fr:
+    - >-
+      Unicorn est un contrôleur de poche pour montures astronomiques, qui tient dans une boîte de
+      Tic-Tac. Basé sur le projet TeenAstro, adapté pour un encombrement minimal et une portabilité
+      maximale.
+    - >-
+      Complet malgré sa taille : pilotage de moteurs pas à pas sur deux axes (TMC2660), GNSS intégré,
+      prise en charge des codeurs, Wi-Fi par la raquette de commande, compatible INDI/ASCOM. Une boîte
+      de Tic-Tac qui surpasse la plupart des raquettes de commande du commerce.
+  en:
+    - >-
+      Unicorn is a pocket-sized controller for astronomical mounts, fitting in a Tic-Tac box. Based on
+      the TeenAstro project, adapted for minimal footprint and maximal portability.
+    - >-
+      Full-featured despite the size: dual-axis stepper control (TMC2660), integrated GNSS, encoder
+      support, WiFi through the hand controller, INDI/ASCOM compatible. A Tic-Tac box that outperforms
+      most commercial hand controllers.
 
 poster: unicorn.webp      # à côté de cette fiche — l'affiche série 2.7 en WebP (1254 × 1254)
-posterAlt: >-
-  Unicorn poster on a worn, chipped cream plate: a rearing mechanical unicorn with cream armour
-  plates, brass gears, a spiralled violet horn, a glowing violet eye and a flowing purple mane, in
-  front of the full moon, deep violet rays and blueprint sketches of a horse head, above the slogan
-  “Small but effective”.
+posterAlt:
+  fr: >-
+    Affiche d'Unicorn sur une plaque crème usée et écaillée : une licorne mécanique cabrée, avec des
+    plaques d'armure crème, des engrenages en laiton, une corne violette en spirale, un œil violet
+    lumineux et une crinière pourpre ondoyante, devant la pleine lune, de profonds rayons violets et
+    des croquis de plan d'une tête de cheval, au-dessus du slogan « Small but effective ».
+  en: >-
+    Unicorn poster on a worn, chipped cream plate: a rearing mechanical unicorn with cream armour
+    plates, brass gears, a spiralled violet horn, a glowing violet eye and a flowing purple mane, in
+    front of the full moon, deep violet rays and blueprint sketches of a horse head, above the slogan
+    “Small but effective”.
 accent: '#6109aa'         # couleur des rayons de l'affiche (médiane relevée sur la 2.7)
