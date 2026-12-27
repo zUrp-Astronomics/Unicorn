@@ -1,8 +1,8 @@
 # SOURCE: zurp-astronomics-site — fiche vitrine de Unicorn, lue par le site zurp-astronomics.github.io
-# AUTHOR: engineer (fiche du site), architect (migration et affiche 2.7)
+# AUTHOR: engineer (fiche du site), architect (migration)
 # DATE: 2026-10-06
-# STATUS: active — fiche du site (content/products/unicorn/, main 47d9bb2), affiche remplacée par la
-#   série 2.7 (ready-room/2.7_unicorn.png) : posterAlt et accent mis à jour, le reste mot pour mot
+# STATUS: active — fiche du site (content/products/unicorn/, main 47d9bb2), reprise mot
+#   pour mot, sauf posterAlt et accent, qui décrivent l'affiche unicorn.webp
 # Correction (dépôt Unicorn, arbitrage de l'humain du 2026-10-06) : le second paragraphe de
 #   description affirmait deux fonctions que le README du dépôt contredit ; il a été réécrit
 #   d'après le dépôt. Rien d'autre n'a changé.
@@ -49,16 +49,17 @@ description:
       support, WiFi through the hand controller, INDI/ASCOM compatible. A Tic-Tac box that outperforms
       most commercial hand controllers.
 
-poster: unicorn.webp      # à côté de cette fiche — l'affiche série 2.7 en WebP (1254 × 1254)
+poster: unicorn.webp      # à côté de cette fiche — l'affiche en WebP (1254 × 1254)
 posterAlt:
   fr: >-
-    Affiche d'Unicorn sur une plaque crème usée et écaillée : une licorne mécanique cabrée, avec des
-    plaques d'armure crème, des engrenages en laiton, une corne violette en spirale, un œil violet
-    lumineux et une crinière pourpre ondoyante, devant la pleine lune, de profonds rayons violets et
-    des croquis de plan d'une tête de cheval, au-dessus du slogan « Small but effective ».
+    Affiche d'Unicorn au bord crème usé et écaillé : une licorne mécanique cabrée, avec des plaques
+    d'armure crème rivetées, des engrenages apparents, une corne en spirale crème et violette, un œil
+    violet lumineux et une crinière violette ondoyante, devant la pleine lune, sur un fond de plan
+    technique bleu nuit traversé de rayons violets, au-dessus du nom « Unicorn » en grandes lettres
+    rouges et du slogan « Small but effective ».
   en: >-
-    Unicorn poster on a worn, chipped cream plate: a rearing mechanical unicorn with cream armour
-    plates, brass gears, a spiralled violet horn, a glowing violet eye and a flowing purple mane, in
-    front of the full moon, deep violet rays and blueprint sketches of a horse head, above the slogan
-    “Small but effective”.
-accent: '#6109aa'         # couleur des rayons de l'affiche (médiane relevée sur la 2.7)
+    Unicorn poster with a worn, chipped cream border: a rearing mechanical unicorn with riveted cream
+    armour plates, exposed gears, a spiralled cream and violet horn, a glowing violet eye and a
+    flowing violet mane, in front of the full moon, on a midnight-blue blueprint background crossed by
+    violet rays, above the name “Unicorn” in large red letters and the slogan “Small but effective”.
+accent: '#7505bd'         # couleur des rayons de l'affiche (médiane relevée sur l'original PNG)
